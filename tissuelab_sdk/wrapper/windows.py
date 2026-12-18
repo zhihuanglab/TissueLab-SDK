@@ -2,9 +2,9 @@ from .common import *  # re-export shared wrappers
 from PIL import Image
 import numpy as np
 from pylibCZIrw import czi
+import io
 import threading
 import time
-import pythoncom
 import czifile
 import xml.etree.ElementTree as ET
 class CziImageWrapper:
